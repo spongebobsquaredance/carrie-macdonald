@@ -59,6 +59,10 @@ footer svg {
 .block-two-thirds {
   width: 60%;
 }
+.block-two-thirds a {
+  color: black;
+  font-weight: bold;
+}
 .block-one-third {
   width: 30%;
 }
@@ -268,6 +272,9 @@ header span+span {
   .intro h2 {
     font-size: 24px;
   }
+  .block-two-thirds {
+    width: 100%;
+  }
   .client-work .block-one-third {
     width: 100%;
   }
@@ -289,8 +296,7 @@ header span+span {
   }
 }
 @media (max-width: 400px) {
-  .block-one-third,
-  .block-two-thirds {
+  .block-one-third {
     width: 100%;
   }
   .intro .content-wrapper {
