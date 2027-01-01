@@ -62,6 +62,7 @@ footer svg {
 .block-two-thirds a {
   color: black;
   font-weight: bold;
+  overflow-wrap: break-word;
 }
 .block-one-third {
   width: 30%;
